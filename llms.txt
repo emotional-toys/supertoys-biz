@@ -1,0 +1,5 @@
+# Supertoys
+
+Supertoys.biz is the public technical-evidence and documentation site for inspectable companion outputs, diagrams, and implementation material. It is not the public companion-story or prototype home.
+
+Constellation context: https://cartheur.com/pages/constellation/
