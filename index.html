@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Emotional Toys Meaningful Interaction Evidence</title>
+    <link rel="icon" type="image/jpeg" href="assets/henry.jpg">
+    <link rel="apple-touch-icon" href="assets/henry.jpg">
+    <link rel="stylesheet" href="assets/site.css">
+  </head>
+  <body>
+    <main class="page">
+      <h1 id="emotional-toys-meaningful-interaction-evidence">Emotional Toys Meaningful Interaction Evidence</h1>
+
+<p>This page introduces how emotional interaction evidence can be reviewed as a readable visual artifact. Instead of relying on vague impressions, the diagram helps show how emotional states change, repeat, and connect across an interaction session. This kind of transparency can reduce fear and the notion of hidden AI manipulation, and it can also help address regulatory concerns by making behavior easier to inspect and explain.</p>
+
+<h2 id="emotional-evidence">Emotional Evidence</h2>
+
+<p>HenryBear produces an emotional evidence bundle from runtime signals and learning state snapshots.</p>
+
+<ul>
+  <li>Default output root: <code class="language-plaintext highlighter-rouge">interactive-toys/bin/Debug/net9.0/artifacts/emotion-evidence</code></li>
+  <li>Bundle output format: <code class="language-plaintext highlighter-rouge">emotion-evidence-YYYYMMDD-HHMMSS/</code></li>
+  <li>Bundle files:
+    <ul>
+      <li><code class="language-plaintext highlighter-rouge">evidence.json</code></li>
+      <li><code class="language-plaintext highlighter-rouge">timeline.csv</code></li>
+      <li><code class="language-plaintext highlighter-rouge">diagram.svg</code></li>
+      <li><code class="language-plaintext highlighter-rouge">manifest.sha256.json</code></li>
+    </ul>
+  </li>
+  <li>Viewer: <a href="https://github.com/cartheur-joi/henry-bear/blob/main/emotion-evidence-viewer/README.md"><code class="language-plaintext highlighter-rouge">emotion-evidence-viewer/README.md</code></a></li>
+</ul>
+
+<h2 id="emotional-diagram-sample">Emotional Diagram (Sample)</h2>
+
+<p>The evidence diagram is the visual summary artifact intended for review and validation.</p>
+
+<p><img src="assets/emotion-evidence-sample.svg" alt="Emotion Evidence Sample" /></p>
+
+<h2 id="how-to-read-this-diagram">How to Read This Diagram</h2>
+
+<p>Use the diagram as a compact map of emotional state over time:</p>
+
+<ul>
+  <li>Treat each cluster as a moment or segment in the runtime interaction.</li>
+  <li>Read directional links as transitions between emotional states.</li>
+  <li>Compare dense vs sparse regions to identify recurring or unstable emotional patterns.</li>
+  <li>Use labels and grouping to understand which emotional signatures are dominant in the session.</li>
+</ul>
+
+<h2 id="how-it-connects-to-the-evidence-bundle">How It Connects to the Evidence Bundle</h2>
+
+<p>The sample diagram is one artifact in a larger evidence set:</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">diagram.svg</code>: the visual structure shown above.</li>
+  <li><code class="language-plaintext highlighter-rouge">timeline.csv</code>: the chronological sequence that explains when transitions occurred.</li>
+  <li><code class="language-plaintext highlighter-rouge">evidence.json</code>: the structured data behind state/transition evidence.</li>
+  <li><code class="language-plaintext highlighter-rouge">manifest.sha256.json</code>: integrity metadata for reproducibility and verification.</li>
+</ul>
+
+<h2 id="what-this-view-is-for">What This View Is For</h2>
+
+<p>This page is focused on the emotional diagram as a review artifact:</p>
+
+<ul>
+  <li>quick inspection of emotional flow</li>
+  <li>identifying repeated loops or sharp state changes</li>
+  <li>comparing sessions at a high level before deeper JSON/CSV analysis</li>
+</ul>
+
+<h2 id="why-this-emotional-toys-concept-matters">Why This Emotional Toys Concept Matters</h2>
+
+<p>If you’re into emotional toys, this is worth looking at because it doesn’t fake emotion with static lines. It actually tracks emotional behavior over time and shows you what happened.</p>
+
+<p>Why that’s useful in practice:</p>
+
+<ul>
+  <li>You can spot patterns instead of guessing from one-off interactions.</li>
+  <li>You can tune behavior using real evidence from sessions.</li>
+  <li>Story goals and technical behavior stay connected because both show up in the same artifacts.</li>
+  <li>Over time, it gives you a better shot at building toys that feel responsive instead of repetitive.</li>
+</ul>
+
+    </main>
+  </body>
+</html>
