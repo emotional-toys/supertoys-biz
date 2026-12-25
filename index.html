@@ -15,7 +15,7 @@
           <p class="eyebrow">&#10022; Season’s greetings from HenryBear &#10022;</p>
           <h1 id="emotional-toys-meaningful-interaction-evidence">A little more wonder, a little more understanding.</h1>
           <p class="hero-intro">This Christmas, explore how HenryBear’s interactions can be made easier to understand.</p>
-          <p>Discover the diagrams and evidence behind an emotional toy, and see how its behavior changes over time.</p>
+          <p>Explore software for reviewing how emotional states change during interactions with a toy, using diagrams and supporting evidence.</p>
           <a class="hero-link" href="#emotional-diagram-sample">Explore the sample diagram <span aria-hidden="true">&#8594;</span></a>
         </div>
         <figure class="hero-portrait">
@@ -28,20 +28,27 @@
   <h2 id="availability-heading">Emotional interaction software, available in 2027</h2>
   <p>For toy makers, interactive experience designers, and researchers, the software helps make interaction behavior easier to review through diagrams and supporting evidence.</p>
   <p>Available to license per seat in 2027; Volatco owners can request it as an included option.</p>
-  <p><a class="hero-link" href="https://volatco.shop/">Visit Volatco Shop <span aria-hidden="true">&#8594;</span></a></p>
+  <p>Toy owners can sample and try the <a href="https://github.com/emotional-toys/AAEIE">open-source AAEIE version on GitHub</a>.</p>
+  <p>Questions about licensing or the Volatco option? <a href="mailto:info@cartheur.com">Email info@cartheur.com</a>.</p>
+  <p><a class="hero-link" href="https://volatco.shop/" target="_blank" rel="noopener noreferrer">Visit Volatco Shop <span aria-hidden="true">&#8594;</span> <span class="link-note">(opens in a new tab)</span></a></p>
   <a href="#emotional-diagram-sample">See the software’s sample diagram <span aria-hidden="true">&#8594;</span></a>
 </section>
 
-<h2>Emotional Toys, Meaningful Interaction, Evidence</h2>
+<section class="availability" aria-labelledby="interaction-evidence-heading">
+  <h2 id="interaction-evidence-heading">Emotional Toys, Meaningful Interaction, Evidence</h2>
+  <p>This page introduces emotional interaction evidence as a readable visual artifact. Alongside the underlying data, the diagram helps people inspect patterns over a session and supports review and documentation of the system’s behavior.</p>
+</section>
 
-<p>This page introduces how emotional interaction evidence can be reviewed as a readable visual artifact. Instead of relying on implicit impressions, the diagram helps show how emotional states change, repeat, and connect across an interaction session. This kind of transparency can reduce fear and the notion of hidden AI manipulation, and it can also help address regulatory concerns by making behavior easier to inspect and understand.</p>
-
+<section class="availability" aria-labelledby="emotional-evidence">
 <h2 id="emotional-evidence">Emotional Evidence</h2>
 
-<p>HenryBear produces an emotional evidence bundle from runtime signals and learning state snapshots.</p>
+<p>HenryBear creates an evidence bundle that helps you review how its emotional states change during an interaction. It brings a visual diagram together with a timeline and the underlying data, so you can explore patterns and examine the details behind them.</p>
+
+<details class="technical-details">
+  <summary>Technical details</summary>
+  <p>The bundle is generated from runtime signals and learning state snapshots.</p>
 
 <ul>
-  <li>Default output root: <code class="language-plaintext highlighter-rouge">interactive-toys/bin/Debug/net9.0/artifacts/emotion-evidence</code></li>
   <li>Bundle output format: <code class="language-plaintext highlighter-rouge">emotion-evidence-YYYYMMDD-HHMMSS/</code></li>
   <li>Bundle files:
     <ul>
@@ -53,26 +60,32 @@
   </li>
   <li>Viewer: <a href="https://github.com/cartheur-joi/henry-bear/blob/main/emotion-evidence-viewer/README.md"><code class="language-plaintext highlighter-rouge">emotion-evidence-viewer/README.md</code></a></li>
 </ul>
+</details>
 
+</section>
+<section class="availability" aria-labelledby="emotional-diagram-sample">
 <h2 id="emotional-diagram-sample">Emotional Diagram (Sample)</h2>
 
-<p><strong>What am I looking at?</strong> This sample maps emotional states and the transitions between them during an interaction. Follow the links between clusters to explore how the session changes over time.</p>
+<p><strong>What am I looking at?</strong> This illustrative sample shows the distribution of happy, neutral, and sad episodes alongside a mood trendline.</p>
 
 <p><a href="https://github.com/cartheur-joi/henry-bear/blob/main/emotion-evidence-viewer/README.md">Explore the technical viewer</a></p>
 
-<p><img src="assets/emotion-evidence-sample.svg" alt="Emotion Evidence Sample" /></p>
+<p><img src="assets/emotion-evidence-sample.svg" alt="Sample of 24 episodes: 11 happy, 8 neutral, and 5 sad. A mood trendline falls from happy toward sad, then rises again." /></p>
 
+</section>
+<section class="availability" aria-labelledby="how-to-read-this-diagram">
 <h2 id="how-to-read-this-diagram">How to Read This Diagram</h2>
 
-<p>Use the diagram as a compact map of emotional state over time:</p>
+<p>Use the sample to explore the summary and trend:</p>
 
 <ul>
-  <li>Treat each cluster as a moment or segment in the runtime interaction.</li>
-  <li>Read directional links as transitions between emotional states.</li>
-  <li>Compare dense vs sparse regions to identify recurring or unstable emotional patterns.</li>
-  <li>Use labels and grouping to understand which emotional signatures are dominant in the session.</li>
+  <li>Compare the colored segments and counts to see the balance of happy, neutral, and sad episodes.</li>
+  <li>Follow the trendline from left to right to see how the example mood changes.</li>
+  <li>Use the timeline and underlying data for a closer look at an actual session.</li>
 </ul>
 
+</section>
+<section class="availability" aria-labelledby="how-it-connects-to-the-evidence-bundle">
 <h2 id="how-it-connects-to-the-evidence-bundle">How It Connects to the Evidence Bundle</h2>
 
 <p>The sample diagram is one artifact in a larger evidence set:</p>
@@ -84,6 +97,8 @@
   <li><code class="language-plaintext highlighter-rouge">manifest.sha256.json</code>: integrity metadata for reproducibility and verification.</li>
 </ul>
 
+</section>
+<section class="availability" aria-labelledby="what-this-view-is-for">
 <h2 id="what-this-view-is-for">What This View Is For</h2>
 
 <p>This page is focused on the emotional diagram as a review artifact:</p>
@@ -94,6 +109,8 @@
   <li>comparing sessions at a high level before deeper JSON/CSV analysis</li>
 </ul>
 
+</section>
+<section class="availability" aria-labelledby="why-this-emotional-toys-concept-matters">
 <h2 id="why-this-emotional-toys-concept-matters">Why This Emotional Toys Concept Matters</h2>
 
 <p>If you’re into emotional toys, this is worth looking at because it doesn’t fake emotion with static lines. It actually tracks emotional behavior over time and shows you what happened.</p>
@@ -107,6 +124,7 @@
   <li>Over time, it gives you a better shot at building toys that feel responsive instead of repetitive.</li>
 </ul>
 
+</section>
       <footer class="holiday-footer">&#10022; Wishing you a season full of curiosity and connection. &#10022;</footer>
     </main>
   </body>

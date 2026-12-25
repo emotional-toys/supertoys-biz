@@ -3,6 +3,7 @@
 Supertoys.biz is the technical companion to Cartheur's SMTWAA compendium. It documents HenryBear's emotional interaction evidence, including diagrams and supporting artifacts for reviewing behavior over time.
 
 The emotional interaction software is available to license per seat in 2027. Volatco owners can request it as an included option.
+Toy owners can sample and try the open-source AAEIE version at https://github.com/emotional-toys/AAEIE.
 
 ## Links
 
@@ -10,4 +11,5 @@ The emotional interaction software is available to license per seat in 2027. Vol
 - Parent site, Cartheur Research: https://cartheur.com/
 - Cartheur constellation context: https://cartheur.com/pages/constellation/
 - Volatco shop: https://volatco.shop/
+- Open-source AAEIE version: https://github.com/emotional-toys/AAEIE
 - Emotional evidence viewer: https://github.com/cartheur-joi/henry-bear/blob/main/emotion-evidence-viewer/README.md

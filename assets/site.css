@@ -119,6 +119,21 @@ h1 {
   color: #fff6e3;
 }
 
+.technical-details {
+  overflow-wrap: anywhere;
+}
+
+.technical-details summary {
+  color: var(--link);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.technical-details summary:focus-visible {
+  outline: 3px solid #f4d28e;
+  outline-offset: 3px;
+}
+
 .holiday-footer {
   margin-top: 2.5rem;
   padding-top: 1.25rem;
