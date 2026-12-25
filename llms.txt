@@ -1,5 +1,13 @@
 # Supertoys
 
-Supertoys.biz is the public technical-evidence and documentation site for inspectable companion outputs, diagrams, and implementation material. It is not the public companion-story or prototype home.
+Supertoys.biz is the technical companion to Cartheur's SMTWAA compendium. It documents HenryBear's emotional interaction evidence, including diagrams and supporting artifacts for reviewing behavior over time.
 
-Constellation context: https://cartheur.com/pages/constellation/
+The emotional interaction software is available to license per seat in 2027. Volatco owners can request it as an included option.
+
+## Links
+
+- Site and sample diagram: https://supertoys.biz/
+- Parent site, Cartheur Research: https://cartheur.com/
+- Cartheur constellation context: https://cartheur.com/pages/constellation/
+- Volatco shop: https://volatco.shop/
+- Emotional evidence viewer: https://github.com/cartheur-joi/henry-bear/blob/main/emotion-evidence-viewer/README.md
