@@ -4,6 +4,7 @@ Supertoys.biz is the technical companion to Cartheur's SMTWAA compendium. It doc
 
 The emotional interaction software is available to license per seat in 2027. Volatco owners can request it as an included option.
 Toy owners can sample and try the open-source AAEIE version at https://github.com/emotional-toys/AAEIE.
+Emotional interaction is a baseline feature of our products. The sample emotional evidence diagram illustrates the interaction model used by the AAEIE code.
 
 ## Links
 
